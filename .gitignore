@@ -1,0 +1,35 @@
+# Desktop and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+# Development and packaging
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+build/
+dist/
+*.o
+*.class
+.pytest_cache/
+.mypy_cache/
+.cache/
+*.log
+*.tmp
+*.zip
+*.tar.gz
+# Local configuration and private research
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+/private-papers/
+/private-test-data/
+/experiment-results/

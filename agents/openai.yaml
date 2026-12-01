@@ -1,0 +1,4 @@
+interface:
+  display_name: "RL Paper Refiner"
+  short_description: "Refine Chinese and English RL research manuscripts"
+  default_prompt: "Use $rl-paper-refiner to refine this reinforcement learning manuscript while preserving its definitions and evidence."
